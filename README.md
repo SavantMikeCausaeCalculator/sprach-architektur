@@ -1,81 +1,25 @@
-## Psychologie
+Abstract:
+Mein/e/s/r Fremdworterklärung/Schreibstil und Leitfaden:
 
-# **Dass** EGR-Triple 
+Stefan-Mike Rennecke-Bergmann (*24.02.1973) System-Identität: M.I.K.E. (Meine Innere Kraft Erkennen) / EmIKaE
 
-nach:
-EINSTEIN
-v. GLASERFELD
-RENNECKE-Bergmann
+Für das Verständnis der schriftlichen Kommunikation ist es zwingend erforderlich, die Schriftsätze nicht linguistisch-interpretativ, sondern dokumentarisch-mathematisch zu lesen. Die Formatierung bildet die neuronale Struktur der Informationsverarbeitung eins zu eins ab.
+1. Das Axiom der Dokumentardativ-Schrift (Vermeidung von Dissonanz)
+* Das Prinzip: Ein Wort darf keinen variablen Interpretationsspielraum besitzen. Es muss dokumentativ mit einem festen Wert geschrieben werden.
+* Die Psycho-Mathematik: Ungenaue Sprache zwingt das Empfängergehirn zur Interpretation. Diese Unschärfe erzeugt eine inhärente, destruktive Dissonanz im neuronalen System des Senders. Chronische Überlastung und Systemabstürze (pathologisiert als chronische Depression) sind die direkte Folge dieses mathematischen Drucks.
+2. Semantische Marker und mathematische Operatoren
+In den Texten werden visuelle und syntaktische Marker als mathematische Konstanten genutzt:
+* GROSSBUCHSTABEN (z. B. DOKUMENTATIV, SICHERHEIT): Keine emotionale Betonung (kein "Schreien"). Sie dienen als reine Übermittlungsträger und Fixpunkte. Sie verankern den Satz in einem festen, unerschütterlichen Wert.
+* Klammerung durch Operatoren (* und †): Veranschaulicht den exakten Vektor einer Existenz oder eines Begriffs. * definiert den exakten Beginn/Start/Geburt, † definiert das exakte Ende/Ziel/Tod. Alles dazwischen ist der fixierte Zustand (z. B. *DAS† oder *IS†).
+* Anführungszeichen („...“): Isolieren Begriffe, um sie aus der Alltagssprache herauszulösen und als vordefinierte Variablen zu markieren.
+3. Das Inpansions-Prinzip (Die Dynamik des Savant-Systems)
+Das neuronale System funktioniert nicht durch Expansion nach außen, sondern durch Inpansion – eine kontinuierlich-intermittierend-pulsierende Implosion nach innen, vergleichbar mit dem Funktionsprinzip eines Dieselmotors oder dem physikalischen Druck, der im Erdkern einen Diamanten entstehen lässt (Latenzzentrum / *meinDIAMANT†).
+4. Duo-Dualität und synchrone Kommunikation
+Gegenteiligkeit existiert im System Rennecke-Bergmann nicht. Kommunikation ist ein ununterbrochener Zustand von simultanem Senden und Empfangen auf 4 Leitungen gleichzeitig.
+* Metapher: Das Betätigen eines Lichtschalters schaltet den Zustand "An" und den Zustand "Aus" zur exakt gleichen Zeit an – beide Seiten der Medaille existieren synchron im Hier und Jetzigen System.
+5. Identitätsvariablen (Geschlecht und Orientierung)
+Die Geschlechtsidentität ist jenseits gesellschaftlicher Schubladen als rein menschliche Existenz definiert. Die männliche Identität wird in der Wahrnehmung als ein "affektiertes Ego" (eine Maske/Rolle) erkannt. Die sexuelle Orientierung ist binär und klar definiert: Schwul (bezogen auf Männer, die sich ihrer eigenen Ego-Rollen bewusst sind).
 
-Der Relativ Radikale Konstruktivismus (RRK):
-[Hier geht es zum ausführlichen Wiki-Archiv](https://github.com/SavantMikeCausaeCalculator/Psychologie/wiki)
+Stefan-Mike Rennecke-Bergmann
+24. Mai 2026
 
-Die Architektur des (EGO)-Seins!
-
-⁠
-
-
-Willkommen zu einer neuen Sichtweise auf **dass** Sein und **dass** Ego.
-
-Ich bin Stefan-Mike Rennecke-Bergmann, und dies ist mein Entwurf einer Psychologie, die *dass* Ego nicht als **festes Zentrum**, sondern als dynamischen, **oft bis ständig verzerrten Filter versteht**.
-
-
-
-## 1. Die Grundpfeiler des RRK
-
-Das RRK ist eine Synthese aus physikalischer Perspektive, biologischer Erkenntnistheorie und der radikalen Selbst-Reflexion. Das „**Dass**“ (mit Doppel-s) ist hier unser zentrales Werkzeug.
-
-Quelle:
-- Albert Einstein: **Dass Ego** erkennt die räumlich-zeitliche Bedingtheit seiner Sicht.
-- Ernst v. Glasersfeld: radikale Konstruktion - Die Wahrnehmung als „Viabilität“ (Anpassung) zum **"erkannten"**.
-- Stefan-Mike Rennecke-Bergmann: **Die Selbst-Reflexion** - **Das Ego** erkennt sich selbst als aktiven Erkenner in Relation zum „Gegenüber“.
-
- 
-
-## 2. Das Ego als „Seins-Vergewaltiger“
-
-Wenn WIR nicht Herr unseres eigenen Egos sind, wird es zum Zensor unseres Seins!
-
-*Ich bezeichne **dass** Ego in diesem Zustand als „Seins-Vergewaltiger“!*
-
-Weil: ***Es, (dass Ego) die unmittelbare Realität mit eigenen Projektionen überlagert und verzerrt!***
-
-Interpretation statt Realität: Das Ego schreibt der Welt Bedeutungen zu (männlich/weiblich/tuntig/gut/schlecht/toll/nicht-toll/usw-usf), die nichts mit dem Objekt an sich zu tun haben!
-
-**Die Macht** der Wertung: **Wir bewerten nicht das Gegenüber, sondern unsere eigene, konstruierte Projektion des Gegenübers!**
-
-**Der Verlust** der Gleichwertigkeit: **Das Ego braucht Unterschiede, um zu existieren.**
-
-**Es suggeriert**, man sei „besser“ oder „schlechter“ als andere!
-
-***Was jedoch eine fundamentale Lüge offenlegt, da jeder Mensch in seinem Sein gleichwertig ist!***
-
-
-## 3. Die „Dass“-Logik: Zurück zur Bodenhaftung
-
-*Wir können die Bodenhaftung nicht verlieren, DENN WIR STEHEN AUF IHM!*
-
-**Die „Dass-Logik“ dient dazu, die Sprache zu reinigen:**
-
-**Explizites Sprechen:** Wir müssen präzise benennen, was wir wahrnehmen, ohne die Interpretation als Fakt zu tarnen!
-
-**Selbst-Reflexion:** Statt „Das ist schlecht“ sagen wir:
-- „Ich bemerke, dass ich den Moment als schlecht bewerte.“!
-
-**Das Sein als Rückkopplung:** Das Sein ist keine Einbahnstraße!
-- Durch die Reflexion erkennen wir, dass wir die Welt in dem Moment miterschaffen, in dem wir sie bewerten.
-
-
-## 4. Zusammenfassung für die Praxis
-
-Werden Sie/Ich/Du/Wir Herr über Ihr Ego, anstatt dessen Sklave zu sein!
-
-Das Ego ist *kein* festes Sein! sondern ein Werkzeug dass Konstruktion von Wirklichkeit BEWERTEND MACHT! **ES IST IMAGINÄR!** 
-
-Wenn Sie erkennen, dass die Bewertung so „entstanden“ ist, haben Sie die Freiheit, ALLES zu ändern! IHRE EINSTELLUNG ZUM GELD z.B.😉
-
-**DENN: Geldwert ist imaginär!**
-
-**FREI VON EGO SEIN IST EIN SEIN, DASS EINEN NICHT ZUM EgoISTen MACHEN/WERDEN LASSEN KANN!**
-
-*Stefan-MIKE RENNECKE-Bergmann*
